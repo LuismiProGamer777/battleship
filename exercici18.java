@@ -2,7 +2,9 @@ package Arrays;
 import java.util.Arrays;
 import java.util.Scanner;
 
-public class exercici18 {
+//hola
+
+public class exercici18 { 
     public static void main(String[] args) {
     Scanner llegir = new Scanner(System.in);
     char[] lletra = {'A','B','C','D','E'};
@@ -72,6 +74,4 @@ public class exercici18 {
     }
     llegir.close();
     }
-}
-
 }
