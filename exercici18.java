@@ -3,6 +3,7 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 //hola
+//Ara estem al pc del jhon, clone fet.
 
 public class exercici18 { 
     public static void main(String[] args) {
